@@ -1,47 +1,62 @@
-CAREER OBJECTIVE
+# Hi, I'm Subhisha! 👋
 
-Motivated Computer Science and Engineering student with an interest in programming, web technologies, and problem-solving. Eager to apply technical knowledge, learn new technologies, and contribute to meaningful software projects while developing practical skills.
+### 💻 Computer Science and Engineering Student | Aspiring Developer
 
-EDUCATION
+🌱 Learning • Building • Innovating
 
-Bachelor of Engineering (B.E.) – Computer Science and Engineering
-Saveetha Engineering College
-Expected Graduation: 2029
+---
 
-CGPA / Percentage: [Add your latest score]
+## 👩‍💻 About Me
 
-TECHNICAL SKILLS
+Hello! I'm Subhisha, a Computer Science and Engineering student at Saveetha Engineering College.
 
-Tools & Platforms: Visual Studio Code, Git, GitHub
+- 🎓 B.E. Computer Science and Engineering (2029)
+- 💡 Interested in Programming, AI and Web Development
+- 🚀 Passionate about building innovative projects
+- 🤝 Enjoy collaborating and participating in hackathons
+- 🌱 Always eager to learn new technologies
 
-Database: SQL
+---
 
-Web Technologies: HTML, CSS, JavaScript
+## 🛠️ Technical Skills
 
-Programming Languages: Python, C, C++, Java
+**Programming Languages**
 
-PROJECTS
+Python | C | C++ | Java
 
-FamilyPath AI  |  Social Impact / Women Empowerment
+**Web Technologies**
 
-Contributed to the development of a project focused on social impact and women empowerment.
+HTML | CSS | JavaScript
 
-Worked with the team on a prototype and project presentation for an innovation competition.
+**Database**
 
-Project prototype: https://kutumbai.lovable.app/ledger
+SQL
 
-ACHIEVEMENTS
+**Tools**
 
-Top 50 finalist in the Smart India Hackathon (SIH).
+Git | GitHub | VS Code
 
-Participated in the RAD Safety Hackathon at IIT Madras.
+---
 
-Participated in the ISRO Hackathon.
+## 🏆 Achievements
 
-LANGUAGES
+- 🥇 Smart India Hackathon – Top 50 Finalist
+- 🚀 Participated in RAD Safety Hackathon at IIT Madras
+- 🛰️ Participated in ISRO Hackathon
 
-German: Beginner / Learning 
+---
 
-PERSONAL STRENGTHS
+## 🚀 Projects
 
-Adaptability  •  Teamwork  •  Quick Learning  •  Problem-solving  •  Time Management
+### FamilyPath AI
+A social impact project focused on women empowerment.
+
+---
+
+## 🎯 Career Goal
+
+To become a skilled software developer and contribute to innovative technology solutions.
+
+---
+
+### ✨ Learning Today, Building Tomorrow!
